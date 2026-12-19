@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Angkringan Mamang Jo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <span class="seal">MJ</span>
+        <span>ANGKRINGAN<br><b>MAMANG JO</b></span>
+      </a>
+      <a href="#cart" class="navcart">Pesanan <span id="count">0</span></a>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WARUNG • MENU DIGITAL</p>
+        <h1>Mamang Jo<span>.</span></h1>
+        <p>Mampir, ngemil, nongkrong.</p>
+      </div>
+      <svg
+        class="art"
+        viewBox="0 0 230 180"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M20 130h190M34 130l12-56h137l13 56M41 74l17-30h111l20 30M55 44l15-9h86l13 9M48 87h133M58 87v43m113-43v43M70 100h88v30H70zM81 99l7-9h26l7 9m12 0 7-9h17M62 74l-6 13m23-13-3 13m23-13-1 13m21-13 1 13m20-13 3 13m16-13 7 13M51 137h132m-117 0-5 14m106-14 5 14M95 31c-8-9 9-12 2-22m18 22c-8-9 9-12 2-22m18 22c-8-9 9-12 2-22" />
+      </svg>
+    </section>
+
+    <div class="layout">
+      <section>
+        <div class="sectionhead">
+          <div>
+            <p class="eyebrow">PILIHAN WARUNG</p>
+            <h2>Daftar menu</h2>
+          </div>
+        </div>
+        <div id="filters" class="filters"></div>
+        <div id="menu"></div>
+      </section>
+
+      <aside id="cart">
+        <p class="eyebrow">PESANAN KAMU</p>
+        <h2>Keranjang</h2>
+        <div id="items"></div>
+        <div class="total">
+          <span>Total</span>
+          <strong id="total">Rp0</strong>
+        </div>
+        <div class="field">
+          <label for="customerName">Nama pemesan</label>
+          <input
+            id="customerName"
+            type="text"
+            placeholder="Contoh: Damian"
+            maxlength="40"
+            autocomplete="name"
+          >
+        </div>
+        <button id="make" class="primary" disabled>Buat nota</button>
+        <button id="reset" class="secondary">Kosongkan pesanan</button>
+      </aside>
+    </div>
+  </main>
+
+  <dialog id="receipt">
+    <div class="dialog-head">
+      <h2>Nota pesanan</h2>
+      <button id="close" aria-label="Tutup">×</button>
+    </div>
+    <img id="preview" alt="Gambar nota pesanan">
+    <button id="download" class="primary">Download nota PNG</button>
+    <button id="back" class="secondary">Kembali ke menu</button>
+  </dialog>
+
+  <footer class="wrap">Angkringan Mamang Jo · Terima kasih sudah mampir.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
