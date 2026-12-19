@@ -55,8 +55,6 @@ const menu = [
   { id: 49, name: "Keripik Ulat Sagu", price: 8000, cat: "Gorengan & Camilan" },
 
   // 4. Menu Aneka Sate 2
-  { id: 50, name: "Sate Jangkrik", price: 4000, cat: "Aneka Sate" },
-  { id: 51, name: "Sate Belalang", price: 5000, cat: "Aneka Sate" },
   { id: 52, name: "Sate Ulat Sagu", price: 6000, cat: "Aneka Sate" },
   { id: 53, name: "Sate Keong Sawah", price: 4000, cat: "Aneka Sate" },
   { id: 54, name: "Belalang Goreng", price: 8000, cat: "Aneka Sate" },
@@ -73,7 +71,6 @@ const menu = [
   { id: 75, name: "Wedang Jahe", price: 5000, cat: "Minuman Panas" },
   { id: 76, name: "Susu Jahe", price: 6000, cat: "Minuman Panas" },
   { id: 77, name: "Wedang Ronde", price: 8000, cat: "Minuman Panas" },
-  { id: 78, name: "Jahe Susu", price: 6000, cat: "Minuman Panas" },
   { id: 79, name: "Kopi Tubruk", price: 4500, cat: "Minuman Panas" },
   { id: 80, name: "Teh Tarik", price: 6000, cat: "Minuman Panas" },
 
@@ -95,7 +92,15 @@ const menu = [
   { id: 93, name: "Sate Seribu Kaki", price: 5000, cat: "Spesial" },
   { id: 94, name: "Gorengan Tidak Bersalah", price: 3000, cat: "Spesial" },
   { id: 95, name: "Mi Setan Tobat", price: 10000, cat: "Spesial" },
-  { id: 96, name: "Wedang Mantan", price: 6000, cat: "Spesial" }
+  { id: 96, name: "Wedang Mantan", price: 6000, cat: "Spesial" },
+
+  // 9. Menu Lain-lainnya
+  { id: 97, name: "Rokok Filter", price: 25000, cat: "Lain-lainnya" },
+  { id: 98, name: "Rokok Kretek", price: 20000, cat: "Lain-lainnya" },
+  { id: 99, name: "Rokok Mild", price: 32000, cat: "Lain-lainnya" },
+  { id: 100, name: "Rokok Filter Sebatang", price: 2500, cat: "Lain-lainnya" },
+  { id: 101, name: "Rokok Kretek Sebatang", price: 2000, cat: "Lain-lainnya" },
+  { id: 102, name: "Rokok Mild Sebatang", price: 2500, cat: "Lain-lainnya" }
 ];
 
 const $ = (id) => document.getElementById(id);
@@ -107,7 +112,8 @@ const cats = [
   "Gorengan & Camilan",
   "Minuman Panas",
   "Minuman Dingin",
-  "Spesial"
+  "Spesial",
+  "Lain-lainnya"
 ];
 
 let category = "Semua";
